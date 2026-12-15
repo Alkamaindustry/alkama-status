@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:26:49Z",
+  "generated_at": "2026-12-15T14:07:14Z",
   "check_interval_hours": 6,
   "source": "alkama-infra/scripts/estate_check.py",
   "sites": [
@@ -9,13 +9,13 @@
       "archetype": "C",
       "http_status": 200,
       "tls": "valid",
-      "tls_days_left": 59,
-      "domain_days_left": null,
+      "tls_days_left": 58,
+      "domain_days_left": 115,
       "health": {
         "checks": {},
         "jobs": {
           "gdpr_cleanup": {
-            "seconds_since_success": 68906,
+            "seconds_since_success": 67731,
             "overdue": false,
             "consecutive_failures": 0
           }
@@ -26,8 +26,8 @@
       "journey": {
         "ok": true,
         "partial": false,
-        "message": "test order TEST-1797258394038 placed and confirmed",
-        "duration_ms": 4837
+        "message": "test order TEST-1797343632724 placed and confirmed",
+        "duration_ms": 5262
       }
     }
   ]
